@@ -1,6 +1,6 @@
 # DescendantWhiskey
 
-Aseets
+Assets
 
 https://github.com/lukeharris3d/DescendantWhiskey/raw/refs/heads/main/assets/bar.hdr
 
